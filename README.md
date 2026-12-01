@@ -15,7 +15,7 @@ C++ / DirectX 기반 게임 클라이언트, 렌더링 실험, 게임 개발에 
 <!-- activity:start -->
 | 저장소 | 날짜 (UTC) | 커밋 | 변경 제목 |
 |---|---|---|---|
-| [kant-ch4-rag](https://github.com/Cocode96/kant-ch4-rag) | 2026-11-29 | [`6e7bb51`](https://github.com/Cocode96/kant-ch4-rag/commit/6e7bb51af9bfb2b3f16546f93711e1f28e139143) | Add reproducible RAG app with synthetic API demonstrations |
+| [kant-ch4-rag](https://github.com/Cocode96/kant-ch4-rag) | 2026-11-30 | [`6d8301b`](https://github.com/Cocode96/kant-ch4-rag/commit/6d8301b93ab10db5d8fb47976c7ee72240cae89c) | Bundle comparison evidence and verify live RAGAS regression |
 | [Dev-Exploration-Lab](https://github.com/Cocode96/Dev-Exploration-Lab) | 2026-11-10 | [`cd13c43`](https://github.com/Cocode96/Dev-Exploration-Lab/commit/cd13c43399f45e1180c95815b6e5fec585b375a5) | revert: restore README before portfolio refresh (#26) |
 | [BinaryPacker](https://github.com/Cocode96/BinaryPacker) | 2026-11-10 | [`e23d922`](https://github.com/Cocode96/BinaryPacker/commit/e23d922d8058db435339349fb882ce3ea55cd63d) | revert: restore previous Binary Packer README |
 <!-- activity:end -->
