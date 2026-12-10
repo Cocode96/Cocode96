@@ -4,7 +4,7 @@
   <br />
 
   <a href="https://github.com/Cocode96">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=680&lines=Game+Client+%26+Graphics+Engineer+(C%2B%2B17+%2F+DX11+%2F+UE5);AI+Agent+%26+RAG+System+Builder+(Python+%2F+LangGraph+%2F+Langfuse);Reproduce+Small%2C+Verify+First%2C+Ship+Clean" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=1800&color=38BDF8&center=true&vCenter=true&width=840&lines=Game+Client+%26+Graphics+Engineer+(C%2B%2B17+%2F+DX11+%2F+UE5);AI+Agent+%26+RAG+System+Builder+(Python+%2F+LangGraph+%2F+Langfuse);Reproduce+Small%2C+Verify+First%2C+Ship+Clean" alt="Typing SVG" />
   </a>
 
   <p>
